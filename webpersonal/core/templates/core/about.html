@@ -1,0 +1,25 @@
+{% extends 'core/base.html' %}
+
+{% block title %}Acerca de{% endblock %}
+
+{% block background %}{% load static %}{% static 'core/img/about-bg.jpg' %}{% endblock %}
+
+{% block headers %}
+<h1>Acerca de</h1>
+<span class="subheading">Biografía</span>
+{% endblock %}
+
+{% block content %}
+<div class="row"> 
+    <div class="col-lg-3 col-md-4 offset-lg-1">
+        <img class="img-fluid avatar" src="{% static 'core/img/avatar.jpg' %}" alt="">
+    </div>
+    <div class="col-lg-7 col-md-8">
+        <h2 class="section-heading">Carlos Garcia Perez</h2>   
+        <p>Naci en Toluca Estado de Mexico el 23 de Agosto de 2006</p>
+        <p>¡Hola! Soy Carlos, un estudiante apasionado por la tecnología, los sistemas y la innovación digital. Me gusta experimentar, aprender cosas nuevas y crear soluciones que mezclen creatividad y funcionalidad. No me gusta quedarme quieto: siempre estoy buscando mejorar, descubrir herramientas nuevas y desafiar mis límites. 🚀
+
+</p>
+    </div>
+</div>
+{% endblock %}
